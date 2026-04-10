@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap');
+
+* {
+  font-family: 'Noto Sans KR', sans-serif;
+  scroll-behavior: smooth;
+}
+
+:root {
+  --bg: #faf7f4;
+  --bg-card: #f3ede6;
+  --accent: #c8956c;
+  --accent-dark: #a97550;
+  --brown: #8b7355;
+  --text: #3d2b1f;
+  --text-light: #7a6352;
+  --border: #e8ddd4;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 3px; }
+
+/* Navbar */
+#navbar {
+  transition: background 0.3s, box-shadow 0.3s, backdrop-filter 0.3s;
+}
+#navbar.scrolled {
+  background: rgba(250, 247, 244, 0.85);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 1px 20px rgba(200, 149, 108, 0.15);
+}
+
+/* Mobile menu */
+#mobile-menu {
+  display: none;
+}
+#mobile-menu.open {
+  display: block;
+}
+
+/* Hero illustration */
+.hero-illustration svg {
+  filter: drop-shadow(0 20px 40px rgba(200, 149, 108, 0.25));
+}
+
+/* Fade-in animation */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Skill badge */
+.skill-badge {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  color: var(--brown);
+  transition: all 0.2s;
+}
+.skill-badge:hover {
+  background: var(--accent);
+  color: white;
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+/* Experience card */
+.exp-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.exp-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(200, 149, 108, 0.2);
+}
+
+/* About card */
+.about-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.about-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(200, 149, 108, 0.15);
+}
+
+/* Section title underline */
+.section-title::after {
+  content: '';
+  display: block;
+  width: 48px;
+  height: 3px;
+  background: var(--accent);
+  border-radius: 2px;
+  margin: 12px auto 0;
+}
+
+/* CTA button */
+.btn-primary {
+  background: var(--accent);
+  color: white;
+  transition: background 0.2s, transform 0.2s;
+}
+.btn-primary:hover {
+  background: var(--accent-dark);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  transition: all 0.2s;
+}
+.btn-outline:hover {
+  background: var(--accent);
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* Timeline dot */
+.timeline-dot {
+  width: 14px;
+  height: 14px;
+  background: var(--accent);
+  border: 3px solid var(--bg);
+  box-shadow: 0 0 0 2px var(--accent);
+}
+
+/* Gradient hero bg */
+.hero-bg {
+  background: linear-gradient(135deg, #fdf6ee 0%, #f5e8d8 50%, #faf7f4 100%);
+}
+
+/* Contact section */
+.contact-section {
+  background: linear-gradient(135deg, #f5e8d8 0%, #fdf6ee 100%);
+}
+
+/* Hamburger lines */
+.ham-line {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: var(--text);
+  border-radius: 2px;
+  transition: all 0.3s;
+}

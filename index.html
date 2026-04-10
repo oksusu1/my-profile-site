@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>이은정 | QA Engineer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#faf7f4]">
+  <!-- Navigation -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-[#faf7f4]/90 backdrop-blur-md transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="#" class="text-2xl font-bold text-[#c8956c]">이은정</a>
+
+      <!-- Desktop Menu -->
+      <div class="hidden md:flex gap-8">
+        <a href="#about" class="text-[#3d2b1f] hover:text-[#c8956c] transition-colors font-medium">About</a>
+        <a href="#skills" class="text-[#3d2b1f] hover:text-[#c8956c] transition-colors font-medium">Skills</a>
+        <a href="#experience" class="text-[#3d2b1f] hover:text-[#c8956c] transition-colors font-medium">Experience</a>
+        <a href="#contact" class="text-[#3d2b1f] hover:text-[#c8956c] transition-colors font-medium">Contact</a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="hamburger" class="md:hidden flex flex-col gap-1.5 cursor-pointer">
+        <span class="ham-line"></span>
+        <span class="ham-line"></span>
+        <span class="ham-line"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="md:hidden hidden bg-[#f3ede6] border-t border-[#e8ddd4] py-4 px-6 space-y-3">
+      <a href="#about" class="block py-2 text-[#3d2b1f] hover:text-[#c8956c] font-medium">About</a>
+      <a href="#skills" class="block py-2 text-[#3d2b1f] hover:text-[#c8956c] font-medium">Skills</a>
+      <a href="#experience" class="block py-2 text-[#3d2b1f] hover:text-[#c8956c] font-medium">Experience</a>
+      <a href="#contact" class="block py-2 text-[#3d2b1f] hover:text-[#c8956c] font-medium">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-bg pt-32 pb-20 px-6" style="margin-top: 70px;">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <!-- Left: Text -->
+      <div class="fade-in">
+        <h2 class="text-sm font-semibold text-[#c8956c] tracking-widest uppercase mb-4">QA Engineer</h2>
+        <h1 class="text-5xl md:text-6xl font-bold text-[#3d2b1f] mb-6 leading-tight">
+          안녕하세요,<br />이은정입니다
+        </h1>
+        <p class="text-lg text-[#7a6352] mb-8 leading-relaxed font-light">
+          꼼꼼하고 일잘하는 직원으로, 소프트웨어 품질 보증에 전념하고 있습니다.
+        </p>
+        <div class="flex gap-4 flex-wrap">
+          <a href="#experience" class="btn-primary px-8 py-3 rounded-lg font-semibold text-white hover:bg-[#a97550] inline-block">
+            경력 보기
+          </a>
+          <a href="#contact" class="btn-outline px-8 py-3 rounded-lg font-semibold inline-block">
+            연락하기
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: Illustration -->
+      <div class="hero-illustration fade-in flex justify-center">
+        <svg viewBox="0 0 300 370" width="300" height="370" xmlns="http://www.w3.org/2000/svg">
+          <!-- Soft background circle -->
+          <circle cx="150" cy="180" r="138" fill="#f3ede6" opacity="0.5"/>
+
+          <!-- === HAIR BACK (long flowing) === -->
+          <path d="M 112 88 Q 82 148 86 215 Q 84 248 96 268 L 102 262 Q 90 232 93 200 Q 92 135 118 90 Z" fill="#3d2010"/>
+          <path d="M 188 88 Q 218 148 214 215 Q 216 248 204 268 L 198 262 Q 210 232 207 200 Q 208 135 182 90 Z" fill="#3d2010"/>
+
+          <!-- === HEAD === -->
+          <ellipse cx="150" cy="98" rx="42" ry="46" fill="#f5dfc8"/>
+
+          <!-- === HAIR TOP === -->
+          <path d="M 108 94 Q 113 52 150 46 Q 187 52 192 94 Q 178 70 150 67 Q 122 70 108 94 Z" fill="#3d2010"/>
+
+          <!-- === EARS === -->
+          <ellipse cx="108" cy="93" rx="8" ry="12" fill="#f5dfc8"/>
+          <ellipse cx="192" cy="93" rx="8" ry="12" fill="#f5dfc8"/>
+
+          <!-- === EARRINGS (drop style) === -->
+          <circle cx="108" cy="98" r="3.5" fill="#c8956c"/>
+          <ellipse cx="108" cy="106" rx="2.5" ry="5" fill="#c8956c"/>
+          <circle cx="192" cy="98" r="3.5" fill="#c8956c"/>
+          <ellipse cx="192" cy="106" rx="2.5" ry="5" fill="#c8956c"/>
+
+          <!-- === EYEBROWS (arched) === -->
+          <path d="M 126 74 Q 136 68 145 72" stroke="#3d2010" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <path d="M 155 72 Q 164 68 174 74" stroke="#3d2010" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+          <!-- === EYES === -->
+          <ellipse cx="136" cy="87" rx="9" ry="7.5" fill="white"/>
+          <ellipse cx="164" cy="87" rx="9" ry="7.5" fill="white"/>
+          <circle cx="136" cy="88" r="5.5" fill="#5a3018"/>
+          <circle cx="164" cy="88" r="5.5" fill="#5a3018"/>
+          <circle cx="136" cy="88" r="2.8" fill="#1a0800"/>
+          <circle cx="164" cy="88" r="2.8" fill="#1a0800"/>
+          <circle cx="138" cy="86" r="1.8" fill="white"/>
+          <circle cx="166" cy="86" r="1.8" fill="white"/>
+
+          <!-- Upper eyelashes left -->
+          <path d="M 127 82 L 125 78" stroke="#3d2010" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M 131 79 L 130 75" stroke="#3d2010" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M 136 78 L 136 74" stroke="#3d2010" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M 141 79 L 142 75" stroke="#3d2010" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M 145 82 L 147 78" stroke="#3d2010" stroke-width="1.5" stroke-linecap="round"/>
+          <!-- Upper eyelashes right -->
+          <path d="M 155 82 L 153 78" stroke="#3d2010" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M 159 79 L 158 75" stroke="#3d2010" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M 164 78 L 164 74" stroke="#3d2010" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M 169 79 L 170 75" stroke="#3d2010" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M 173 82 L 175 78" stroke="#3d2010" stroke-width="1.5" stroke-linecap="round"/>
+
+          <!-- === NOSE === -->
+          <path d="M 150 94 Q 146 105 149 107 Q 151 107 154 105 Q 150 94 150 94" fill="#e8c4a8" opacity="0.7"/>
+
+          <!-- === ROSY CHEEKS === -->
+          <ellipse cx="122" cy="102" rx="13" ry="8" fill="#f4a080" opacity="0.32"/>
+          <ellipse cx="178" cy="102" rx="13" ry="8" fill="#f4a080" opacity="0.32"/>
+
+          <!-- === LIPS === -->
+          <path d="M 139 114 Q 150 110 161 114 Q 156 120 150 121 Q 144 120 139 114 Z" fill="#e07575"/>
+          <path d="M 139 114 Q 150 117 161 114" stroke="#c85555" stroke-width="0.8" fill="none"/>
+
+          <!-- === NECK === -->
+          <rect x="143" y="140" width="14" height="16" rx="3" fill="#f5dfc8"/>
+
+          <!-- === BLOUSE (white) === -->
+          <path d="M 128 156 Q 150 160 172 156 L 170 262 Q 150 265 130 262 Z" fill="white"/>
+          <path d="M 135 156 Q 143 165 150 168 Q 157 165 165 156" stroke="#e0d0c0" stroke-width="1.5" fill="none"/>
+
+          <!-- === BLAZER === -->
+          <path d="M 100 156 Q 118 150 128 156 L 124 265 L 98 268 L 90 205 Z" fill="#9b855c"/>
+          <path d="M 200 156 Q 182 150 172 156 L 176 265 L 202 268 L 210 205 Z" fill="#9b855c"/>
+          <!-- Blazer buttons -->
+          <circle cx="150" cy="202" r="3.5" fill="#7a6340"/>
+          <circle cx="150" cy="218" r="3.5" fill="#7a6340"/>
+
+          <!-- === ARMS + SLEEVES === -->
+          <path d="M 100 162 Q 84 198 80 235 Q 90 242 96 238 L 108 170 Z" fill="#f5dfc8"/>
+          <path d="M 100 162 Q 86 192 82 222 Q 88 226 94 225 L 106 170 Z" fill="#9b855c"/>
+          <path d="M 200 162 Q 216 198 220 235 Q 210 242 204 238 L 192 170 Z" fill="#f5dfc8"/>
+          <path d="M 200 162 Q 214 192 218 222 Q 212 226 206 225 L 194 170 Z" fill="#9b855c"/>
+
+          <!-- Hands -->
+          <ellipse cx="82" cy="238" rx="11" ry="8" fill="#f5dfc8"/>
+          <ellipse cx="218" cy="238" rx="11" ry="8" fill="#f5dfc8"/>
+
+          <!-- === SKIRT (A-line) === -->
+          <path d="M 126 262 Q 118 280 112 314 Q 150 318 188 314 Q 182 280 174 262 Z" fill="#c8956c"/>
+          <path d="M 112 314 Q 150 322 188 314" stroke="#a97550" stroke-width="1.5" fill="none"/>
+
+          <!-- === DESK TOP === -->
+          <rect x="55" y="238" width="190" height="9" rx="4" fill="#d4aa80"/>
+
+          <!-- === LAPTOP === -->
+          <!-- Screen -->
+          <rect x="82" y="174" width="136" height="66" rx="6" fill="#6b5535"/>
+          <rect x="87" y="179" width="126" height="56" rx="4" fill="#eef4ff"/>
+          <!-- Screen code lines -->
+          <rect x="95" y="187" width="50" height="4" rx="2" fill="#c8956c" opacity="0.8"/>
+          <rect x="95" y="195" width="82" height="4" rx="2" fill="#7ab0d8" opacity="0.8"/>
+          <rect x="95" y="203" width="66" height="4" rx="2" fill="#c8956c" opacity="0.6"/>
+          <rect x="95" y="211" width="90" height="4" rx="2" fill="#7ab0d8" opacity="0.6"/>
+          <rect x="95" y="219" width="44" height="4" rx="2" fill="#80c080" opacity="0.8"/>
+          <!-- Laptop base -->
+          <rect x="70" y="237" width="160" height="9" rx="4" fill="#8b7040"/>
+
+          <!-- === LEGS === -->
+          <rect x="128" y="312" width="18" height="44" rx="6" fill="#f5dfc8"/>
+          <rect x="154" y="312" width="18" height="44" rx="6" fill="#f5dfc8"/>
+
+          <!-- === HEELS === -->
+          <path d="M 124 352 L 150 352 Q 150 360 144 362 Q 132 364 124 359 Z" fill="#7a5535"/>
+          <rect x="122" y="358" width="4" height="8" rx="2" fill="#5a3820"/>
+          <path d="M 150 352 L 176 352 Q 176 360 170 362 Q 158 364 150 359 Z" fill="#7a5535"/>
+          <rect x="174" y="358" width="4" height="8" rx="2" fill="#5a3820"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 px-6 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl font-bold text-center text-[#3d2b1f] mb-4 section-title">About Me</h2>
+
+      <p class="text-center text-[#7a6352] mb-16 text-lg max-w-2xl mx-auto leading-relaxed">
+        소프트웨어의 품질을 지키는 일에 자부심을 가지고 있습니다. 꼼꼼한 관찰력과 체계적인 사고로 문제를 조기에 발견하고, 팀과 함께 최고의 제품을 만들어갑니다.
+      </p>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Card 1 -->
+        <div class="about-card p-8 rounded-xl text-center fade-in">
+          <div class="text-4xl mb-4">🔍</div>
+          <h3 class="text-xl font-bold text-[#3d2b1f] mb-3">꼼꼼함</h3>
+          <p class="text-[#7a6352] leading-relaxed">
+            세부 사항을 놓치지 않고, 사용자 입장에서 모든 가능성을 검토합니다.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="about-card p-8 rounded-xl text-center fade-in">
+          <div class="text-4xl mb-4">🎯</div>
+          <h3 class="text-xl font-bold text-[#3d2b1f] mb-3">문제 해결</h3>
+          <p class="text-[#7a6352] leading-relaxed">
+            발견한 이슈를 명확히 분석하고 효과적인 해결책을 제시합니다.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="about-card p-8 rounded-xl text-center fade-in">
+          <div class="text-4xl mb-4">✨</div>
+          <h3 class="text-xl font-bold text-[#3d2b1f] mb-3">품질 보증</h3>
+          <p class="text-[#7a6352] leading-relaxed">
+            사용자가 최고의 경험을 할 수 있도록 지속적으로 개선합니다.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-20 px-6 bg-[#faf7f4]">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl font-bold text-center text-[#3d2b1f] mb-4 section-title">Skills</h2>
+      <p class="text-center text-[#7a6352] mb-16 text-lg max-w-2xl mx-auto">
+        다양한 기술과 도구를 활용한 QA 활동을 진행하고 있습니다.
+      </p>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Programming Languages -->
+        <div class="fade-in">
+          <h3 class="text-lg font-semibold text-[#3d2b1f] mb-4">Programming Languages</h3>
+          <div class="flex flex-wrap gap-3">
+            <span class="skill-badge px-4 py-2 rounded-full text-sm font-medium">HTML</span>
+            <span class="skill-badge px-4 py-2 rounded-full text-sm font-medium">CSS</span>
+            <span class="skill-badge px-4 py-2 rounded-full text-sm font-medium">JavaScript</span>
+            <span class="skill-badge px-4 py-2 rounded-full text-sm font-medium">Python</span>
+          </div>
+        </div>
+
+        <!-- Testing Tools -->
+        <div class="fade-in">
+          <h3 class="text-lg font-semibold text-[#3d2b1f] mb-4">Testing Tools & Frameworks</h3>
+          <div class="flex flex-wrap gap-3">
+            <span class="skill-badge px-4 py-2 rounded-full text-sm font-medium">Selenium</span>
+            <span class="skill-badge px-4 py-2 rounded-full text-sm font-medium">JIRA</span>
+            <span class="skill-badge px-4 py-2 rounded-full text-sm font-medium">TestRail</span>
+            <span class="skill-badge px-4 py-2 rounded-full text-sm font-medium">Postman</span>
+          </div>
+        </div>
+
+        <!-- QA Skills -->
+        <div class="fade-in">
+          <h3 class="text-lg font-semibold text-[#3d2b1f] mb-4">QA Expertise</h3>
+          <div class="flex flex-wrap gap-3">
+            <span class="skill-badge px-4 py-2 rounded-full text-sm font-medium">Manual Testing</span>
+            <span class="skill-badge px-4 py-2 rounded-full text-sm font-medium">Automation Testing</span>
+            <span class="skill-badge px-4 py-2 rounded-full text-sm font-medium">API Testing</span>
+            <span class="skill-badge px-4 py-2 rounded-full text-sm font-medium">Performance Testing</span>
+          </div>
+        </div>
+
+        <!-- Others -->
+        <div class="fade-in">
+          <h3 class="text-lg font-semibold text-[#3d2b1f] mb-4">Others</h3>
+          <div class="flex flex-wrap gap-3">
+            <span class="skill-badge px-4 py-2 rounded-full text-sm font-medium">Git</span>
+            <span class="skill-badge px-4 py-2 rounded-full text-sm font-medium">REST API</span>
+            <span class="skill-badge px-4 py-2 rounded-full text-sm font-medium">Database</span>
+            <span class="skill-badge px-4 py-2 rounded-full text-sm font-medium">Agile</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="py-20 px-6 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl font-bold text-center text-[#3d2b1f] mb-4 section-title">Experience</h2>
+      <p class="text-center text-[#7a6352] mb-16 text-lg max-w-2xl mx-auto">
+        다양한 조직에서 경험한 QA 엔지니어로서의 여정입니다.
+      </p>
+
+      <div class="space-y-8">
+        <!-- KB헬스케어 -->
+        <div class="exp-card p-8 rounded-xl fade-in">
+          <div class="flex items-start gap-4">
+            <div class="timeline-dot mt-1"></div>
+            <div class="flex-1">
+              <h3 class="text-2xl font-bold text-[#3d2b1f]">KB헬스케어</h3>
+              <p class="text-[#c8956c] font-semibold mt-1">QA Engineer</p>
+              <p class="text-[#7a6352] text-sm mt-2">2023.09 ~ 현재</p>
+              <p class="text-[#7a6352] leading-relaxed mt-4">
+                의료 및 건강관리 서비스의 품질을 보증하는 역할을 수행 중입니다. 정기적인 테스트 계획 수립 및 실행, 버그 분석 및 리포팅을 담당하며, 사용자 경험 개선을 위한 테스트 자동화를 추진하고 있습니다.
+              </p>
+              <div class="flex flex-wrap gap-2 mt-4">
+                <span class="text-xs bg-[#f3ede6] text-[#8b7355] px-3 py-1 rounded-full">Manual Testing</span>
+                <span class="text-xs bg-[#f3ede6] text-[#8b7355] px-3 py-1 rounded-full">API Testing</span>
+                <span class="text-xs bg-[#f3ede6] text-[#8b7355] px-3 py-1 rounded-full">JIRA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 일루미나리안 -->
+        <div class="exp-card p-8 rounded-xl fade-in">
+          <div class="flex items-start gap-4">
+            <div class="timeline-dot mt-1"></div>
+            <div class="flex-1">
+              <h3 class="text-2xl font-bold text-[#3d2b1f]">일루미나리안</h3>
+              <p class="text-[#c8956c] font-semibold mt-1">QA Engineer</p>
+              <p class="text-[#7a6352] text-sm mt-2">2019.07 ~ 2021.05</p>
+              <p class="text-[#7a6352] leading-relaxed mt-4">
+                웹 및 모바일 애플리케이션의 QA 활동을 수행했습니다. 테스트 케이스 작성, 수동 테스트 및 자동화 테스트 개발, 성능 테스트를 통해 최고 품질의 제품 릴리스를 지원했습니다.
+              </p>
+              <div class="flex flex-wrap gap-2 mt-4">
+                <span class="text-xs bg-[#f3ede6] text-[#8b7355] px-3 py-1 rounded-full">Web Testing</span>
+                <span class="text-xs bg-[#f3ede6] text-[#8b7355] px-3 py-1 rounded-full">Mobile Testing</span>
+                <span class="text-xs bg-[#f3ede6] text-[#8b7355] px-3 py-1 rounded-full">Selenium</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 한글과컴퓨터 -->
+        <div class="exp-card p-8 rounded-xl fade-in">
+          <div class="flex items-start gap-4">
+            <div class="timeline-dot mt-1"></div>
+            <div class="flex-1">
+              <h3 class="text-2xl font-bold text-[#3d2b1f]">한글과컴퓨터</h3>
+              <p class="text-[#c8956c] font-semibold mt-1">QA Engineer</p>
+              <p class="text-[#7a6352] text-sm mt-2">2021.06 ~ 2023.08</p>
+              <p class="text-[#7a6352] leading-relaxed mt-4">
+                한글 문서 편집 소프트웨어의 품질 관리를 담당했습니다. 다양한 사용 환경에서의 기능 검증, 회귀 테스트 관리, 그리고 사용자 피드백 분석을 통한 이슈 추적 및 해결을 주도했습니다.
+              </p>
+              <div class="flex flex-wrap gap-2 mt-4">
+                <span class="text-xs bg-[#f3ede6] text-[#8b7355] px-3 py-1 rounded-full">Automation Testing</span>
+                <span class="text-xs bg-[#f3ede6] text-[#8b7355] px-3 py-1 rounded-full">Regression Testing</span>
+                <span class="text-xs bg-[#f3ede6] text-[#8b7355] px-3 py-1 rounded-full">Test Planning</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section py-20 px-6">
+    <div class="max-w-2xl mx-auto text-center fade-in">
+      <h2 class="text-4xl font-bold text-[#3d2b1f] mb-4 section-title">Let's Connect</h2>
+      <p class="text-[#7a6352] text-lg mb-12 leading-relaxed">
+        새로운 기회나 협업에 대해 이야기하고 싶으신가요?<br />언제든 연락주세요!
+      </p>
+      <a href="mailto:jerry9590@naver.com" class="btn-primary px-12 py-4 rounded-lg font-semibold text-white text-lg inline-block hover:bg-[#a97550] transition-colors">
+        jerry9590@naver.com
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#f3ede6] py-8 px-6 border-t border-[#e8ddd4]">
+    <div class="max-w-6xl mx-auto text-center text-[#7a6352] text-sm">
+      <p>&copy; 2024 이은정. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
